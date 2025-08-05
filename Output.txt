@@ -1,0 +1,184 @@
+         Welcome to Tic-Tac-Toe Game 
+
+ | --- | --- | --- |
+ |  1  |  2  |  3  |
+ |  4  |  5  |  6  |
+ |  7  |  8  |  9  |
+ | --- | --- | --- |
+
+ X will play first. Enter a slot number to place X in : 
+3
+ | --- | --- | --- |
+ |  1  |  2  |  X  |
+ |  4  |  5  |  6  |
+ |  7  |  8  |  9  |
+ | --- | --- | --- |
+O's turn; enter a slot number to place O in:
+6
+ | --- | --- | --- |
+ |  1  |  2  |  X  |
+ |  4  |  5  |  O  |
+ |  7  |  8  |  9  |
+ | --- | --- | --- |
+X's turn; enter a slot number to place X in:
+5
+ | --- | --- | --- |
+ |  1  |  2  |  X  |
+ |  4  |  X  |  O  |
+ |  7  |  8  |  9  |
+ | --- | --- | --- |
+O's turn; enter a slot number to place O in:
+7
+ | --- | --- | --- |
+ |  1  |  2  |  X  |
+ |  4  |  X  |  O  |
+ |  O  |  8  |  9  |
+ | --- | --- | --- |
+X's turn; enter a slot number to place X in:
+1
+ | --- | --- | --- |
+ |  X  |  2  |  X  |
+ |  4  |  X  |  O  |
+ |  O  |  8  |  9  |
+ | --- | --- | --- |
+O's turn; enter a slot number to place O in:
+2
+ | --- | --- | --- |
+ |  X  |  O  |  X  |
+ |  4  |  X  |  O  |
+ce X in:
+9
+ | --- | --- | --- |
+ |  X  |  O  |  X  |
+ |  4  |  X  |  O  |
+ |  O  |  8  |  X  |
+ | --- | --- | --- |
+Congratulation! X's have Won! Thanks for Playing.
+-------------------------------------------------------
+
+         Welcome to Tic-Tac-Toe Game 
+
+ | --- | --- | --- |
+ |  1  |  2  |  3  |
+ |  4  |  5  |  6  |
+ |  7  |  8  |  9  |
+ | --- | --- | --- |
+
+ X will play first. Enter a slot number to place X in : 
+5
+ | --- | --- | --- |
+ |  1  |  2  |  3  |
+ |  4  |  X  |  6  |
+ |  7  |  8  |  9  |
+ | --- | --- | --- |
+O's turn; enter a slot number to place O in:
+9
+ | --- | --- | --- |
+ |  1  |  2  |  3  |
+ |  4  |  X  |  6  |
+ |  7  |  8  |  O  |
+ | --- | --- | --- |
+X's turn; enter a slot number to place X in:
+2
+ | --- | --- | --- |
+ |  1  |  X  |  3  |
+ |  4  |  X  |  6  |
+ |  7  |  8  |  O  |
+ | --- | --- | --- |
+O's turn; enter a slot number to place O in:
+8
+ | --- | --- | --- |
+ |  1  |  X  |  3  |
+ |  4  |  X  |  6  |
+ |  7  |  O  |  O  |
+ | --- | --- | --- |
+X's turn; enter a slot number to place X in:
+7
+ | --- | --- | --- |
+ |  1  |  X  |  3  |
+ |  4  |  X  |  6  |
+ |  X  |  O  |  O  |
+ | --- | --- | --- |
+O's turn; enter a slot number to place O in:
+3
+ | --- | --- | --- |
+ |  1  |  X  |  O  |
+ |  4  |  X  |  6  |
+ |  X  |  O  |  O  |
+ | --- | --- | --- |
+X's turn; enter a slot number to place X in:
+6
+ | --- | --- | --- |
+ |  1  |  X  |  O  |
+ |  4  |  X  |  X  |
+ |  X  |  O  |  O  |
+ | --- | --- | --- |
+O's turn; enter a slot number to place O in:
+4
+ | --- | --- | --- |
+ |  1  |  X  |  O  |
+ |  O  |  X  |  X  |
+ |  X  |  O  |  O  |
+ | --- | --- | --- |
+X's turn; enter a slot number to place X in:
+1
+ | --- | --- | --- |
+ |  X  |  X  |  O  |
+ |  O  |  X  |  X  |
+ |  X  |  O  |  O  |
+ | --- | --- | --- |
+It's Draw! Thanks for Playing.
+-------------------------------------------------------
+
+         Welcome to Tic-Tac-Toe Game
+
+ | --- | --- | --- |
+ |  1  |  2  |  3  |
+ |  4  |  5  |  6  |
+ |  7  |  8  |  9  |
+ | --- | --- | --- |
+
+ X will play first. Enter a slot number to place X in :
+3
+ | --- | --- | --- |
+ |  1  |  2  |  X  |
+ |  4  |  5  |  6  |
+ |  7  |  8  |  9  |
+ | --- | --- | --- |
+O's turn; enter a slot number to place O in:
+5
+ | --- | --- | --- |
+ |  1  |  2  |  X  |
+ |  4  |  O  |  6  |
+ |  7  |  8  |  9  |
+ | --- | --- | --- |
+X's turn; enter a slot number to place X in:
+6
+ | --- | --- | --- |
+ |  1  |  2  |  X  |
+ |  4  |  O  |  X  |
+ |  7  |  8  |  9  |
+ | --- | --- | --- |
+O's turn; enter a slot number to place O in:
+9
+ | --- | --- | --- |
+ |  1  |  2  |  X  |
+ |  4  |  O  |  X  |
+ |  7  |  8  |  O  |
+ | --- | --- | --- |
+X's turn; enter a slot number to place X in:
+2
+ | --- | --- | --- |
+ |  1  |  X  |  X  |
+ |  4  |  O  |  X  |
+ |  7  |  8  |  O  |
+ | --- | --- | --- |
+O's turn; enter a slot number to place O in:
+1
+ | --- | --- | --- |
+ |  O  |  X  |  X  |
+ |  4  |  O  |  X  |
+ |  7  |  8  |  O  |
+ | --- | --- | --- |
+Congratulation! O's have Won! Thanks for Playing.
+-------------------------------------------------------
